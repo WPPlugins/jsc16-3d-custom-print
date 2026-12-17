@@ -1,0 +1,33 @@
+{
+  "version": "1.0.0",
+  "id_modelo": "ceramic_tile",
+  "nome_comercial": "Standard 15cm Square Ceramic Tile",
+  "categoria": "tiles",
+  
+  "frontend": {
+    "ficheiro_3d": "tile.glb",
+    "no_impressao_nome": "Mesh_Print_Area",
+    "camera_posicao_inicial": { "x": 0, "y": -0.32, "z": 4 },
+    "controlo_rotacao": {
+      "auto_rodar": true,
+      "velocidade": 0.02,
+      "angulo_paragem": 3.1416,
+      "limitar_zoom": { "min": 2, "max": 7 }
+    },
+    "upload_cliente": {
+      "proporcao_obrigatoria": 1,
+      "largura_minima_px": 1270,
+      "altura_minima_px": 1270,
+      "formatos_aceites": ["image/jpeg", "image/png"]
+    }
+  },
+  
+  "backend_impressao": {
+    "modo_suporte": "claro",
+    "cor_fundo_achatar": "#ffffff",
+    "resolucao_dpi": 300,
+    "formato_saida_sugerido": "tiff",
+    "perfil_cor_icc": "CoatedFOGRA39.icc",
+    "sangria_mm": 2.0
+  }
+}

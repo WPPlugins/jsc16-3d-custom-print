@@ -1,0 +1,25 @@
+/* Estilos básicos para o contentor do visualizador 3D */
+#jsc16-3d-personalizador-wrapper {
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+#canvas-3d-personalizador-container {
+    border-radius: 4px;
+    overflow: hidden;
+    cursor: grab;
+}
+
+#canvas-3d-personalizador-container:active {
+    cursor: grabbing;
+}
+
+.jsc16-3d-btn-personalizar {
+    padding:10px 15px;
+    display: inline;
+    background: #6e6bff;
+    color:#fff;
+    font-size:medium;
+    border: none;
+    border-radius: 20px;
+}

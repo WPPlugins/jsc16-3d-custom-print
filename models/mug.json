@@ -1,0 +1,33 @@
+{
+  "version": "1.0.0",
+  "id_modelo": "ceramic_mug",
+  "nome_comercial": "Standard Ceramic Mug",
+  "categoria": "mugs",
+  
+  "frontend": {
+    "ficheiro_3d": "mug.glb",
+    "no_impressao_nome": "Mesh_Print_Area",
+    "camera_posicao_inicial": { "x": 0, "y": -0.05, "z": 4 },
+    "controlo_rotacao": {
+      "auto_rodar": true,
+      "velocidade": 0.02,
+      "angulo_paragem": -1.5708,
+      "limitar_zoom": { "min": 1.5, "max": 7 }
+    },
+    "upload_cliente": {
+      "proporcao_obrigatoria": 1.17,
+      "largura_minima_px": 1170,
+      "altura_minima_px": 1000,
+      "formatos_aceites": ["image/jpeg", "image/png"]
+    }
+  },
+  
+  "backend_impressao": {
+    "modo_suporte": "claro",
+    "cor_fundo_achatar": "#ffffff",
+    "resolucao_dpi": 300,
+    "formato_saida_sugerido": "tiff",
+    "perfil_cor_icc": "CoatedFOGRA39.icc",
+    "sangria_mm": 2.0
+  }
+}
